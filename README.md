@@ -10,4 +10,4 @@ Discord has a bio character limit of 300, so in order to encode .text in hexcode
     255	      0	  30000	  30255	   762f	bf
 ```
 
-**Target**: 150 bytes
+**Target**: 150 bytes (currently 170% of the target size)
