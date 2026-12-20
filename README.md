@@ -7,7 +7,7 @@ A brainfuck interpreter designed to be small enough for the code itself to be pu
 2. run a makerule from the set below
 
 ## Makerules
-- `standalone`: build just the bf file (will SEGV since one argument to the main function is memory for the tape)
+- `standalone`: build an ELF64 executable file for the interpreter
 - `payload`: build just the binary payload (the code itself)
 - `harness`: build the payload and the harness to make it runnable. you can swap out the `bf.bin` file with one you decoded to run it in the harness
 - `size`: print the size of everything
