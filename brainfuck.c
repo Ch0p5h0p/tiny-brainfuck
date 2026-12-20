@@ -30,51 +30,6 @@ __attribute__((noreturn)) static inline void exit(int status) {
 
 static u8 mem[30000];
 
-// int bf_main(char *p) {
-//     u8 *m = mem;
-//
-//     for (; *p; ++p)
-//         switch (*p) {
-//         case '>':
-//             ++m;
-//             break;
-//         case '<':
-//             --m;
-//             break;
-//         case '+':
-//             ++*m;
-//             break;
-//         case '-':
-//             --*m;
-//             break;
-//         case '.':
-//             write(1, m, 1);
-//             break;
-//         case ',':
-//             *m = read(0, m, 1) == 1 ? *m : 255;
-//             break;
-//         case '[':
-//             if (!*m) {
-//                 int d = 1;
-//                 do {
-//                     ++p;
-//                     d += (*p == '[') - (*p == ']');
-//                 } while (d);
-//             }
-//             break;
-//
-//         case ']':
-//             if (*m) {
-//                 int d = 1;
-//                 do {
-//                     --p;
-//                     d += (*p == ']') - (*p == '[');
-//                 } while (d);
-//             }
-//             break;
-//         }
-//     return 0;
-// }
 int bf_main(char *p) {
     u8 *m = mem;
 
