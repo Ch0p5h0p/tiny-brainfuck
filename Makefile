@@ -51,5 +51,8 @@ size: standalone payload harness
 	wc -c $(PAYLOAD)
 	size -A $(BUILD)/bf-harness
 
+clean-objs:
+	find . -name "*.o" | xargs -I {} rm {}
+	
 clean:
 	rm -rf $(BUILD)
